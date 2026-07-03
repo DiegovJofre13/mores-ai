@@ -1,0 +1,6 @@
+.env.local
+node_modules/
+.next/
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal

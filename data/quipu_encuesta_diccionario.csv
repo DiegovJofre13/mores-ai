@@ -1,0 +1,16 @@
+question_id,dimension,texto,escala
+q1_lead_trust,Liderazgo y confianza,Confío en las decisiones del equipo de liderazgo,Likert 1-5
+q2_lead_comm,Comunicación,El liderazgo comunica de forma clara y transparente,Likert 1-5
+q3_psafety_speak,Seguridad psicológica,Puedo expresar desacuerdo sin miedo a consecuencias,Likert 1-5
+q4_psafety_mistake,Seguridad psicológica,Puedo admitir un error sin que se use en mi contra,Likert 1-5
+q5_recog_freq,Reconocimiento,Recibo reconocimiento cuando hago un buen trabajo,Likert 1-5
+q6_recog_fair,Reconocimiento,El reconocimiento en mi equipo es justo,Likert 1-5
+q7_feedback,Feedback,Recibo feedback útil para mejorar mi desempeño,Likert 1-5
+q8_growth,Desarrollo y carrera,Veo oportunidades de crecimiento en la empresa,Likert 1-5
+q9_belong,Pertenencia e inclusión,Siento que pertenezco y puedo ser yo mismo/a,Likert 1-5
+q10_mission,Alineación con la misión,Entiendo cómo mi trabajo conecta con la misión,Likert 1-5
+q11_values_understand,Alineación con valores,Entiendo los valores de la empresa,Likert 1-5
+q12_values_lived,Alineación con valores,Los líderes modelan los valores en la práctica,Likert 1-5
+q13_autonomy,Autonomía,Tengo autonomía para tomar decisiones en mi trabajo,Likert 1-5
+q14_workload,Carga de trabajo,Mi carga de trabajo es sostenible,Likert 1-5
+q15_enps,Intención de recomendar,Recomendaría Quipu como un buen lugar para trabajar,Likert 1-5
